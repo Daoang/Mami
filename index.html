@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Mamiii! 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Caveat:wght@500;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="floaters" aria-hidden="true"></div>
+
+<main>
+  <section id="cakeScreen" class="screen active">
+    <h1>Happy Birthday Mamiii! 💗</h1>
+    <div class="cake" id="cake">
+      <div class="candle">
+        <div class="flame"></div>
+        <div class="smoke"></div>
+      </div>
+      <div class="tier top"><span>🍓 💗 🍓</span></div>
+      <div class="tier mid"><span>💗 🤍 💗 🤍 💗</span></div>
+      <div class="tier base"><span>🍓 🤍 🍓 🤍 🍓 🤍 🍓</span></div>
+      <div class="plate"></div>
+    </div>
+    <p class="lead">Make a wish, Mami! Then blow the candle! 🎂</p>
+    <div class="row">
+      <button id="micBtn">🎤 Turn on microphone</button>
+      <button id="blowBtn" class="soft">Blow the Candle</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section id="partyScreen" class="screen">
+    <div class="hero">
+      <h2 class="shout">HAPPY BIRTHDAY, MAMIII!! 💗</h2>
+      <p class="lead">Today is all about you. You deserve all the happiness in the world!</p>
+    </div>
+    <h2>Our Little Memories Together 💗</h2>
+    <div class="gallery" id="gallery"></div>
+    <div class="mail">
+      <p class="lead">I have a little letter for you, Mami. Open it when you're ready. 💌</p>
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="back"></span>
+        <span class="note">For Mami 💗</span>
+        <span class="front"></span>
+        <span class="flap"></span>
+        <span class="seal">💗</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="letterScreen" class="screen">
+    <div class="paper" id="paper"><span id="typed"></span><span class="cursor" id="cursor"></span></div>
+    <div class="row sticky">
+      <button id="skipBtn" class="soft">Skip typing</button>
+      <button id="nextBtn" hidden>One last surprise 💗</button>
+    </div>
+  </section>
+
+  <section id="finalScreen" class="screen">
+    <div class="bigheart">💗</div>
+    <h2 class="shout">I LOVE YOU SO MUCH, MAMIII! 💗</h2>
+    <p class="lead">Thank you for being our wonderful Mami. Here's to more memories, laughter, and happiness together!</p>
+    <button id="replayBtn">Replay Our Birthday Surprise 💗</button>
+  </section>
+</main>
+
+<div id="lightbox" hidden>
+  <img id="bigImg" alt="Our memory">
+  <button class="soft">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
